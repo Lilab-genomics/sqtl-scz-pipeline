@@ -141,7 +141,7 @@ for cohort in ${COHORTS[@]}; do
 
     $PLINK2 \
         --pfile ${cohort}/04_ancestry_pca/${cohort}_forPCA_raw \
-        --geno 0.05 \
+        --geno 0.1 \
         --maf 0.05 \
         --hwe 1e-6 \
         --make-pgen \
