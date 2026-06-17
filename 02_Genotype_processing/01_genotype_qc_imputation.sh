@@ -300,19 +300,18 @@ minimac4 \
 
 
 ############################################
-
-mkdir -p 09_for_michigan
-
-$PLINK \
-    --bfile 08_strand_check/merged_same_ancestry_chr${CHR}_qc-updated-chr${CHR} \
-    --recode vcf-fid \
-    --out 09_for_michigan/merged_same_ancestry_chr${CHR}_for_MIS
-
-bgzip -f 09_for_michigan/merged_same_ancestry_chr${CHR}_for_MIS.vcf
-tabix -f -p vcf 09_for_michigan/merged_same_ancestry_chr${CHR}_for_MIS.vcf.gz
-
-echo "Upload this file to Michigan Imputation Server:"
-echo "09_for_michigan/merged_same_ancestry_chr${CHR}_for_MIS.vcf.gz"
+#mkdir -p 09_for_michigan
+#
+#$PLINK \
+#    --bfile 08_strand_check/merged_same_ancestry_chr${CHR}_qc-updated-chr${CHR} \
+#    --recode vcf-fid \
+#    --out 09_for_michigan/merged_same_ancestry_chr${CHR}_for_MIS
+#
+#bgzip -f 09_for_michigan/merged_same_ancestry_chr${CHR}_for_MIS.vcf
+#tabix -f -p vcf 09_for_michigan/merged_same_ancestry_chr${CHR}_for_MIS.vcf.gz
+#
+#echo "Upload this file to Michigan Imputation Server:"
+#echo "09_for_michigan/merged_same_ancestry_chr${CHR}_for_MIS.vcf.gz"
 
 
 ############################################
