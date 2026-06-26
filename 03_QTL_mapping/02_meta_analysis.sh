@@ -11,6 +11,7 @@ SCHEME STDERR
 ############################################################
 
 MARKER chr_pos_gene
+ALLELE effect_allele other_allele
 EFFECT slope
 STDERR slope_se
 PVALUE pval
@@ -19,7 +20,7 @@ WEIGHT N
 ############################################################
 # Input files (harmonized summary statistics)
 # Each file must contain:
-# chr_pos_gene, slope, slope_se, pval_beta, N
+# chr_pos_gene, ffect_allele other_allele, slope, slope_se, pval_beta
 ############################################################
 
 PROCESS AFR_Marker.txt
