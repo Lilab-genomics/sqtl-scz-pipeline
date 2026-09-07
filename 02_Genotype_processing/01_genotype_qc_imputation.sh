@@ -356,7 +356,6 @@ $PLINK \
 
 $PLINK \
     --bfile 10_post_imputation/chr${CHR}.impute \
-    --hwe 0.000001 \
     --maf 0.05 \
     --make-bed \
     --out 10_post_imputation/merged_same_ancestry_chr${CHR}_impute_filter
